@@ -1,0 +1,7 @@
+series_id,series_name,unit,change_kind,start_value,latest_value,total_change,min_value,min_date,max_value,max_date,max_drawdown,max_drawdown_date,unusual_days,latest_trend,latest_ma_short,latest_ma_long
+DFII10,10-Year TIPS Real Yield,%,diff,1.72,2.81,1.09,1.53,2024-09-17,2.95,2026-10-05,-0.75,2024-09-17,43,Uptrend,2.829,2.7874
+DFII5,5-Year TIPS Real Yield,%,diff,1.72,2.66,0.94,1.11,2026-02-27,2.77,2026-12-03,-1.18,2026-02-27,40,Uptrend,2.6445,2.5592
+T10YIE,10-Year Breakeven Inflation,%,diff,2.16,2.09,-0.07,2.02,2024-09-10,2.5,2026-05-04,-0.43,2026-12-15,49,Downtrend,2.1285,2.236
+T5YIE,5-Year Breakeven Inflation,%,diff,2.12,2.07,-0.05,1.86,2024-09-06,2.72,2026-05-04,-0.69,2026-12-15,56,Downtrend,2.1395,2.2736
+T5YIFR,5Y5Y Forward Inflation Rate,%,diff,2.2,2.11,-0.09,2.02,2025-04-04,2.46,2024-07-19,-0.44,2025-04-04,42,Downtrend,2.1175,2.1984
+DGS10,10-Year Nominal Treasury,%,diff,3.88,4.9,1.02,3.63,2024-09-16,5.31,2026-10-05,-1.07,2024-09-16,44,Downtrend,4.9575,5.0234

@@ -1,0 +1,19 @@
+series_id,series_name,year,obs_count,start_value,end_value,year_change,avg_value,max_drawdown,unusual_count,up_flags,down_flags
+DFII10,10-Year TIPS Real Yield,2024,250,1.72,2.24,0.52,1.9371,-0.75,16,14,2
+DFII10,10-Year TIPS Real Yield,2025,249,2.24,1.93,-0.31,1.9631,-0.67,12,7,5
+DFII10,10-Year TIPS Real Yield,2026,240,1.93,2.81,0.88,2.2777,-0.62,15,10,5
+DFII5,5-Year TIPS Real Yield,2024,250,1.72,2.0,0.28,1.8744,-0.88,12,8,4
+DFII5,5-Year TIPS Real Yield,2025,249,2.0,1.47,-0.53,1.5065,-1.13,13,6,7
+DFII5,5-Year TIPS Real Yield,2026,240,1.47,2.66,1.19,1.8862,-1.18,15,13,2
+T10YIE,10-Year Breakeven Inflation,2024,250,2.16,2.34,0.18,2.2708,-0.41,20,11,9
+T10YIE,10-Year Breakeven Inflation,2025,249,2.34,2.25,-0.09,2.3301,-0.29,13,5,8
+T10YIE,10-Year Breakeven Inflation,2026,240,2.25,2.09,-0.16,2.3085,-0.43,16,4,12
+T5YIE,5-Year Breakeven Inflation,2024,250,2.12,2.38,0.26,2.2517,-0.66,15,8,7
+T5YIE,5-Year Breakeven Inflation,2025,249,2.38,2.26,-0.12,2.4143,-0.44,18,8,10
+T5YIE,5-Year Breakeven Inflation,2026,240,2.26,2.07,-0.19,2.3973,-0.69,23,10,13
+T5YIFR,5Y5Y Forward Inflation Rate,2024,250,2.2,2.3,0.1,2.29,-0.31,18,8,10
+T5YIFR,5Y5Y Forward Inflation Rate,2025,249,2.3,2.24,-0.06,2.2459,-0.44,10,4,6
+T5YIFR,5Y5Y Forward Inflation Rate,2026,240,2.24,2.11,-0.13,2.2196,-0.41,14,5,9
+DGS10,10-Year Nominal Treasury,2024,250,3.88,4.58,0.7,4.208,-1.07,19,13,6
+DGS10,10-Year Nominal Treasury,2025,249,4.58,4.18,-0.4,4.2932,-0.82,10,4,6
+DGS10,10-Year Nominal Treasury,2026,240,4.18,4.9,0.72,4.5861,-0.82,15,8,7

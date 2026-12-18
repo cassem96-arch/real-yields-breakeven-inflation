@@ -1,0 +1,7 @@
+series_id,series_name,unit,change_kind,frequency,is_primary,is_regime_indicator
+DFII10,10-Year TIPS Real Yield,%,diff,"Daily, percent",True,False
+DFII5,5-Year TIPS Real Yield,%,diff,"Daily, percent",False,False
+T10YIE,10-Year Breakeven Inflation,%,diff,"Daily, percent",False,True
+T5YIE,5-Year Breakeven Inflation,%,diff,"Daily, percent",False,False
+T5YIFR,5Y5Y Forward Inflation Rate,%,diff,"Daily, percent",False,False
+DGS10,10-Year Nominal Treasury,%,diff,"Daily, percent",False,False

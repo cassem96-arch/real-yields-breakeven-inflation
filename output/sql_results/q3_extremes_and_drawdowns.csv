@@ -1,0 +1,7 @@
+series_id,series_name,period_min,period_max,worst_drawdown,worst_drawdown_date
+DFII10,10-Year TIPS Real Yield,1.53,2.95,-0.75,2024-09-17
+DFII5,5-Year TIPS Real Yield,1.11,2.77,-1.18,2026-02-27
+DGS10,10-Year Nominal Treasury,3.63,5.31,-1.07,2024-09-16
+T10YIE,10-Year Breakeven Inflation,2.02,2.5,-0.43,2026-12-15
+T5YIE,5-Year Breakeven Inflation,1.86,2.72,-0.69,2026-12-15
+T5YIFR,5Y5Y Forward Inflation Rate,2.02,2.46,-0.44,2025-04-04

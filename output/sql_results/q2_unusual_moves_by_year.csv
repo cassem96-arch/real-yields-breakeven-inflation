@@ -1,0 +1,19 @@
+series_id,series_name,year,total_unusual,up_flags,down_flags
+DFII10,10-Year TIPS Real Yield,2024,16.0,14.0,2.0
+DFII10,10-Year TIPS Real Yield,2025,12.0,7.0,5.0
+DFII10,10-Year TIPS Real Yield,2026,15.0,10.0,5.0
+DFII5,5-Year TIPS Real Yield,2024,12.0,8.0,4.0
+DFII5,5-Year TIPS Real Yield,2025,13.0,6.0,7.0
+DFII5,5-Year TIPS Real Yield,2026,15.0,13.0,2.0
+DGS10,10-Year Nominal Treasury,2024,19.0,13.0,6.0
+DGS10,10-Year Nominal Treasury,2025,10.0,4.0,6.0
+DGS10,10-Year Nominal Treasury,2026,15.0,8.0,7.0
+T10YIE,10-Year Breakeven Inflation,2024,20.0,11.0,9.0
+T10YIE,10-Year Breakeven Inflation,2025,13.0,5.0,8.0
+T10YIE,10-Year Breakeven Inflation,2026,16.0,4.0,12.0
+T5YIE,5-Year Breakeven Inflation,2024,15.0,8.0,7.0
+T5YIE,5-Year Breakeven Inflation,2025,18.0,8.0,10.0
+T5YIE,5-Year Breakeven Inflation,2026,23.0,10.0,13.0
+T5YIFR,5Y5Y Forward Inflation Rate,2024,18.0,8.0,10.0
+T5YIFR,5Y5Y Forward Inflation Rate,2025,10.0,4.0,6.0
+T5YIFR,5Y5Y Forward Inflation Rate,2026,14.0,5.0,9.0

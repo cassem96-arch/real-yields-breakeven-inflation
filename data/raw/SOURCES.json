@@ -1,0 +1,78 @@
+{
+  "source": "Federal Reserve Bank of St. Louis, FRED",
+  "download_pattern": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=<SERIES_ID>",
+  "series": [
+    {
+      "series_id": "DFII10",
+      "name": "10-Year TIPS Real Yield",
+      "frequency": "Daily, percent",
+      "url": "https://fred.stlouisfed.org/series/DFII10",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "2003-01-02",
+      "last_observation": "2026-12-16",
+      "rows": 6250,
+      "sha256": "73eebe35aba30b09059e7a2abd17f0a20418a4356ebee7e09a2f0bb2d61fa310"
+    },
+    {
+      "series_id": "DFII5",
+      "name": "5-Year TIPS Real Yield",
+      "frequency": "Daily, percent",
+      "url": "https://fred.stlouisfed.org/series/DFII5",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII5",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "2003-01-02",
+      "last_observation": "2026-12-16",
+      "rows": 6250,
+      "sha256": "3e504622edb48b9205953846c904e14b2057138fc2eb4582ce2e3154237d77c1"
+    },
+    {
+      "series_id": "T10YIE",
+      "name": "10-Year Breakeven Inflation",
+      "frequency": "Daily, percent",
+      "url": "https://fred.stlouisfed.org/series/T10YIE",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "2003-01-02",
+      "last_observation": "2026-12-17",
+      "rows": 6251,
+      "sha256": "0c0d5ad17b7f0f3462309dc70c6a228747ca6ad8a8b52db3f125ca8cc94e2bd9"
+    },
+    {
+      "series_id": "T5YIE",
+      "name": "5-Year Breakeven Inflation",
+      "frequency": "Daily, percent",
+      "url": "https://fred.stlouisfed.org/series/T5YIE",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "2003-01-02",
+      "last_observation": "2026-12-17",
+      "rows": 6251,
+      "sha256": "af180b54120ea6b0f3334d94e808eddb5e6c2b461d04b3ef342173d81456d80f"
+    },
+    {
+      "series_id": "T5YIFR",
+      "name": "5Y5Y Forward Inflation Rate",
+      "frequency": "Daily, percent",
+      "url": "https://fred.stlouisfed.org/series/T5YIFR",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIFR",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "2003-01-02",
+      "last_observation": "2026-12-17",
+      "rows": 6251,
+      "sha256": "95e579852f0c616bc2837ac4ba7f7f7e02c51f25d166683b113cca68b0d9c858"
+    },
+    {
+      "series_id": "DGS10",
+      "name": "10-Year Nominal Treasury",
+      "frequency": "Daily, percent",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "1962-01-02",
+      "last_observation": "2026-12-16",
+      "rows": 16947,
+      "sha256": "2b686c4acc9a4f69a78eb50ee516441a24a680bdb8ff541a8a5741804c8ff323"
+    }
+  ]
+}
